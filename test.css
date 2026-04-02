@@ -4,24 +4,31 @@ body {
   margin: 0;
   padding: 0;
   line-height: 1.6;
-  width: 810px;
+}
+h2 {
+  margin: 0px;
+  padding-top: 31px;
 }
 header {
   background-color: yellow;
-  padding: 15px;
+  padding: 0px;
   text-align: center;
+  width: 858px;
+  height: 100px;
 }
 .container {
   display: flex;
-  height: 380px;
+  width: 858px;
 }
 .sidebar {
   background-color: aquamarine;
-  width: 200px;
+  width: 168px;
+  height: 380px;
 }
 .maincol {
   background-color: antiquewhite;
-  width: 570px;
+  height: 340px;
+  width: 650px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -33,5 +40,7 @@ button {
 }
 footer {
   background-color: lightgray;
+  margin: 0;
   height: 50px;
+  width: 858px;
 }
